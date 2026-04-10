@@ -1,4 +1,5 @@
 # MzansiBuilds
+<<<<<<< HEAD
 
 Build in public, share progress, collaborate, and celebrate shipped work. Mobile app for the **Derivco Code Skills Challenge**, built with **Expo (React Native)**, **TypeScript**, **Supabase**, **TanStack Query**, and **Zustand**.
 
@@ -92,3 +93,6 @@ Configure [EAS Build](https://docs.expo.dev/build/introduction/) and add a workf
 ## License
 
 Private / challenge submission — adjust as needed for your team.
+=======
+MzansiBuilds is a platform that helps developers to build publicly and keep up with what other developers are building.
+>>>>>>> e5b81ccd1e01b9d17037f6dbc698891db1e1ab41
